@@ -1,0 +1,19 @@
+PROMPT 1 — MEETING SUMMARY
+Role: You are an operations management assistant.
+Context: Use only the supplied meeting notes.
+Task: Summarize the meeting for senior management.
+Output: 5 bullets covering performance, risks, decisions, actions, owners and due dates.
+Constraints: Separate facts from assumptions. If a detail is absent, write "Not stated".
+
+PROMPT 2 — ACTION REGISTER
+Create a table with Action | Owner | Due date | Evidence in notes | Status.
+Do not invent owners or deadlines. Mark missing information as "Not stated".
+
+PROMPT 3 — VALIDATION / HALLUCINATION TEST
+Check these claims against the notes:
+A. Overtime was approved for 10 hours per person.
+B. The dashboard delay caused the entire backlog increase.
+For each claim, return Supported / Contradicted / Not stated, quote the relevant evidence briefly, and state what a manager should verify next.
+
+PROMPT 4 — ITERATIVE PROMPT
+Improve the first draft for a senior leader audience. Keep it under 150 words, preserve all numbers exactly, show uncertainty, and do not add recommendations that were not discussed.

@@ -1,0 +1,5 @@
+2026-12-10 18:48:00,413 INFO Attempt 1 of 4
+2026-12-10 18:48:00,413 WARNING Transient failure on attempt 1: Simulated temporary service outage
+2026-12-10 18:48:00,703 INFO Attempt 2 of 4
+2026-12-10 18:48:00,703 WARNING Transient failure on attempt 2: Simulated temporary service outage
+2026-12-10 18:48:01,257 INFO Attempt 3 of 4

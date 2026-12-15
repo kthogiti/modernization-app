@@ -1,0 +1,1 @@
+Act as a first-time onboarding reviewer. Compare README line by line with source, tests and requirements. Identify incorrect/missing commands, assumptions, schemas, status codes and unsupported claims. Correct only evidence-backed issues. Do not claim commands were executed without evidence. Keep the fresh setup results template blank for the participant to complete.

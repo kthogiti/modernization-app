@@ -1,0 +1,8 @@
+FICTIONAL SERVICE INCIDENT UPDATE
+Incident: INC-2026-044
+Impact: 18% of payment status enquiries are delayed in one processing region.
+Start: 10:15 IST
+Current status: workaround active; permanent fix under investigation.
+Owner: Service Operations
+Next update: 14:00 IST
+Training sample only.

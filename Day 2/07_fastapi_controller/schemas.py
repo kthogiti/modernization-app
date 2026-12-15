@@ -1,0 +1,26 @@
+from decimal import Decimal
+from pydantic import BaseModel, ConfigDict, EmailStr, Field
+
+
+class EmployeeCreate(BaseModel):
+    name: str = Field(min_length=2, max_length=100)
+    email: EmailStr
+    salary: Decimal = Field(gt=0)
+    department: str = Field(min_length=1, max_length=100)
+
+
+class EmployeeUpdate(BaseModel):
+    name: str | None = Field(default=None, min_length=2, max_length=100)
+    email: EmailStr | None = None
+    salary: Decimal | None = Field(default=None, gt=0)
+    department: str | None = Field(default=None, min_length=1, max_length=100)
+
+
+class EmployeeResponse(BaseModel):
+    id: int
+    name: str
+    email: EmailStr
+    salary: Decimal
+    department: str
+
+    model_config = ConfigDict(from_attributes=True)

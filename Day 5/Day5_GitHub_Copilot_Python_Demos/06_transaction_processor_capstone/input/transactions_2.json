@@ -1,0 +1,16 @@
+[
+    {
+        "transaction_id": "TXN1003",
+        "account_id": "ACC103",
+        "amount": 5000,
+        "currency": "USD",
+        "status": "COMPLETED"
+    },
+    {
+        "transaction_id": "TXN1004",
+        "account_id": "ACC104",
+        "amount": -1000,
+        "currency": "INR",
+        "status": "COMPLETED"
+    }
+]

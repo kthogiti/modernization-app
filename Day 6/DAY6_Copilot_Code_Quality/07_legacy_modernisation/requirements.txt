@@ -1,0 +1,4 @@
+# Intentionally outdated starter pin for migration assessment.
+# Replace only after checking official Flask compatibility and release notes.
+Flask==1.1.2
+pytest>=8.0,<10

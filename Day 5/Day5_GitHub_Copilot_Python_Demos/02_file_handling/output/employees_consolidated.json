@@ -1,0 +1,20 @@
+[
+    {
+        "employee_id": 101,
+        "name": "Rahul",
+        "department": "IT",
+        "source_file": "employees_1.json"
+    },
+    {
+        "employee_id": 102,
+        "name": "Priya",
+        "department": "HR",
+        "source_file": "employees_1.json"
+    },
+    {
+        "employee_id": 103,
+        "name": "Amit",
+        "department": "Finance",
+        "source_file": "employees_2.json"
+    }
+]

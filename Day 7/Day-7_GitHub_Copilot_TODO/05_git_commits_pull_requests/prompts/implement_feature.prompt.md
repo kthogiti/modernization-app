@@ -1,0 +1,1 @@
+Inspect payment_rules.py and tests. Propose one small, deterministic additional validation rule appropriate for this teaching example. First explain the rule and wait for learner confirmation. After confirmation, implement the rule and focused pytest test. Do not invent regulatory requirements or arbitrary limits. Preserve existing valid behavior and explain changed files.

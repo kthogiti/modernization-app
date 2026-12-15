@@ -1,0 +1,1 @@
+Inspect actual imports, routes, models and calls. Generate docs/architecture.md with Mermaid diagram of implemented components and dependencies. Do not invent database, queue, auth provider, external API, deployment platform or async interaction. Include explanation and scope/limitations. Replace the TODO placeholder and ensure Mermaid syntax is valid.

@@ -1,0 +1,1 @@
+Inspect git status, staged/unstaged diff and recent commit style. Propose up to three Conventional Commit messages `type(scope): imperative description`. Explain exact changes covered. Do not stage, commit or claim tests passed without output. Recommend splitting unrelated changes.

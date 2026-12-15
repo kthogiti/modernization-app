@@ -1,0 +1,1 @@
+Act as a Git maintainer. Inspect git status, staged and unstaged diffs and recent commit style. Propose up to three Conventional Commit messages using type(scope): imperative description. Explain which exact changes each message covers. Do not claim tests passed unless terminal output proves it. Do not run git commit or stage files. Recommend splitting unrelated changes.

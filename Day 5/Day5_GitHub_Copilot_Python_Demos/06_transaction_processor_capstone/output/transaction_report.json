@@ -1,0 +1,36 @@
+{
+    "total_records": 4,
+    "successful_records": 3,
+    "rejected_records": 1,
+    "transactions": [
+        {
+            "transaction_id": "TXN1001",
+            "account_id": "ACC101",
+            "amount": 15000.0,
+            "currency": "INR",
+            "status": "COMPLETED"
+        },
+        {
+            "transaction_id": "TXN1002",
+            "account_id": "ACC102",
+            "amount": 25000.0,
+            "currency": "INR",
+            "status": "PENDING"
+        },
+        {
+            "transaction_id": "TXN1003",
+            "account_id": "ACC103",
+            "amount": 5000.0,
+            "currency": "USD",
+            "status": "COMPLETED"
+        }
+    ],
+    "rejected": [
+        {
+            "source_file": "transactions_2.json",
+            "transaction_id": "TXN1004",
+            "reason": "Input should be greater than 0"
+        }
+    ],
+    "processing_duration_seconds": 0.2599
+}

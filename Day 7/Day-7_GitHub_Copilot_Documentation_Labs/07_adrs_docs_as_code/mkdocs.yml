@@ -1,0 +1,11 @@
+site_name: Docs-as-Code Payment API
+site_description: Engineering documentation for the teaching service
+theme:
+  name: material
+nav:
+  - Home: index.md
+  - Architecture: architecture.md
+  - ADRs:
+      - ADR Index: adr/index.md
+      - ADR 0001: adr/0001-fastapi.md
+      - ADR 0002: adr/0002-pydantic.md

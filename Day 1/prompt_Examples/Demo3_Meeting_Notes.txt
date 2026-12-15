@@ -1,0 +1,16 @@
+WEEKLY OPERATIONS REVIEW — MEETING NOTES
+Date: 02 November 2026
+Participants: Operations Manager, Team Leads, Quality Lead
+
+1. Backlog increased from 287 to 337 cases over the last two reporting days.
+2. The team completed 150 cases on 09 October and 145 on 10 October.
+3. Two experienced reviewers were on planned leave during the period.
+4. The team reported that a new queue dashboard was delayed; no confirmed root cause was established.
+5. Quality defects were 2.1% this week versus 1.8% last week.
+6. Action: Team Lead to validate the age profile of pending cases by 04 November.
+7. Action: Quality Lead to sample 30 recently completed cases by 05 November.
+8. No decision was made to approve overtime or change the service-level target.
+
+IMPORTANT VALIDATION TEST:
+A draft email circulating separately claims that "overtime was approved for 10 hours per person" and that "the dashboard delay caused the entire backlog increase". Neither claim is supported by these meeting notes.
+

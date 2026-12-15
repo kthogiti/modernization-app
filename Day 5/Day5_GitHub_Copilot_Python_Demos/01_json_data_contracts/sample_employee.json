@@ -1,0 +1,7 @@
+{
+    "employee_id": 101,
+    "name": "Rahul",
+    "department": "Technology",
+    "salary": 85000,
+    "active": true
+}

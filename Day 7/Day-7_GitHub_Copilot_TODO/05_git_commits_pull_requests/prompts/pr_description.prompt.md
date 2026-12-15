@@ -1,0 +1,1 @@
+Compare current feature branch with base using actual diff, commit history and test output. Generate PR_DESCRIPTION.md with specific title, summary, business context, changes, API/config impact, tests actually run and results, security/privacy, breaking changes, deployment, limitations and reviewer focus. Do not infer intent or claim unrun tests. Do not submit, approve or merge.

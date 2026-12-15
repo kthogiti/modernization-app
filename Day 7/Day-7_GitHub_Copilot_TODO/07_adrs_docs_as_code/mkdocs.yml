@@ -1,0 +1,7 @@
+site_name: TODO – Copilot-generated course service documentation
+theme:
+  name: material
+nav:
+  - Home: index.md
+  - Architecture: architecture.md
+  - ADRs: adr/index.md
